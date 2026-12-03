@@ -3286,5 +3286,45 @@
       }
     ],
     "notes": ""
+  },
+  {
+    "id": "doki-s-eggplant-and-peppers",
+    "title": "Doki’s eggplant and peppers",
+    "status": "favorite",
+    "owners": [
+      "emma"
+    ],
+    "categories": [
+      "entrees"
+    ],
+    "vegetarian": true,
+    "servings": "4",
+    "time": "2 hours",
+    "source": {
+      "label": "Harsh",
+      "links": []
+    },
+    "image": "images/doki-s-eggplant-and-peppers-mx827c5h.jpg",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          "2 eggplants",
+          "3 peppers"
+        ]
+      }
+    ],
+    "directions": [
+      {
+        "group": "",
+        "steps": [
+          "Cube eggplants and cut peppers intro strips. Season with salt, pepper, and olive oil.",
+          "Heat eggplant and peppers at 375 F for 1 hour.",
+          "Reduce heat of eggplants to 200F for another 45 minutes to an hour.",
+          "Reduce heat of peppers to 150F for 1 hour."
+        ]
+      }
+    ],
+    "notes": ""
   }
 ]
