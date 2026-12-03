@@ -3326,5 +3326,65 @@
       }
     ],
     "notes": ""
+  },
+  {
+    "id": "cauliflower-flatbread-pizza",
+    "title": "Cauliflower flatbread pizza",
+    "status": "to-try",
+    "owners": [
+      "emma"
+    ],
+    "categories": [
+      "entrees"
+    ],
+    "vegetarian": true,
+    "servings": "3",
+    "time": "30 mins",
+    "source": {
+      "label": "",
+      "links": [
+        {
+          "text": "Grandaisy bakery",
+          "url": "https://www.grandaisybakery.com/roman-style-pizza"
+        }
+      ]
+    },
+    "image": "images/cauliflower-flatbread-pizza-mx82mzhs.jpg",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          "Pizza dough or focaccia"
+        ]
+      },
+      {
+        "group": "The Cavolfiore Topping",
+        "items": [
+          "½ medium head (about 2 to 2 ½ cups), sliced very thin",
+          "¾ cup (about 3 oz), finely grated gruyère cheese",
+          "3 tbsp plain dry breadcrumbs",
+          "2-3 tbsp Extra-virgin olive oil",
+          "½ tsp kosher salt",
+          "¼ tsp freshly ground black pepper",
+          "pinch of crushed red pepper flakes",
+          "2 tbsp fresh flat-leaf parsley, finely chopped"
+        ]
+      }
+    ],
+    "directions": [
+      {
+        "group": "",
+        "steps": [
+          "Prep the dough.",
+          "Set your oven to 475°F (245°C) with a rack in the bottom third (this ensures a crisp, golden bottom crust).",
+          "In a bowl, toss the thin cauliflower slices with 2 tablespoons of olive oil, salt, black pepper, and red pepper flakes (if using) until evenly coated. Keeping the slices thin allows the edges to char and turn sweet like french fries.",
+          "Scatter half of the grated Gruyère evenly over the dough. Arrange the oiled cauliflower slices in an even, slightly overlapping layer across the crust.",
+          "Sprinkle the remaining Gruyère and the breadcrumbs over the cauliflower, then finish with a light drizzle of olive oil.",
+          "Bake on the lower rack for 18 to 22 minutes, rotating the pan halfway through, until the bottom crust is deeply golden and crisp and the cauliflower edges are browned and caramelized.",
+          "Remove from the oven and immediately scatter the fresh chopped parsley over the top."
+        ]
+      }
+    ],
+    "notes": ""
   }
 ]
