@@ -3494,5 +3494,60 @@
       }
     ],
     "notes": ""
+  },
+  {
+    "id": "spicy-chicken-noodle-jar-with-broccoli-and-pak-choy",
+    "title": "Spicy Chicken Noodle Jar with Broccoli and Pak Choy",
+    "status": "to-try",
+    "owners": [
+      "emma"
+    ],
+    "categories": [
+      "entrees"
+    ],
+    "vegetarian": false,
+    "servings": "4",
+    "time": "20 mins",
+    "source": {
+      "label": "",
+      "links": [
+        {
+          "text": "The Doctor’s Kitchen",
+          "url": "https://www.thedoctorskitchen.com/recipes/spicy-chicken-noodle-jar-with-broccoli-and-pak-choy"
+        }
+      ]
+    },
+    "image": "images/spicy-chicken-noodle-jar-with-broccoli-and-pak-choy-mx906q01.jpg",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          "4 tbsp soy sauce",
+          "2 tbsp rice vinegar",
+          "4 tsp chili oil",
+          "4 cloves garlic cloves finely grated",
+          "4 vegetable stock cube crumbled",
+          "400g chicken breast  cooked leftovers and shredded",
+          "320g broccoli  cut into 2cm florets",
+          "320g spring onion sliced",
+          "320g pak choi leaves separated",
+          "240g edamame (fresh)",
+          "180g vermicelli noodles",
+          "2l water boiling",
+          "4 lime juiced"
+        ]
+      }
+    ],
+    "directions": [
+      {
+        "group": "",
+        "steps": [
+          "Mix the soy, vinegar, chilli oil, garlic and crumbled stock cube together in a 1 litre mason jar.",
+          "Add the chicken, vegetables, edamame and noodles to the jar.",
+          "When ready to eat, add the boiling water to the jar and mix well. Cover the jar and leave to stand for 5 minutes before adding some lime juice and eating immediately."
+        ]
+      }
+    ],
+    "notes": ""
   }
 ]
