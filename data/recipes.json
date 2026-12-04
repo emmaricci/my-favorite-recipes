@@ -3433,5 +3433,66 @@
       }
     ],
     "notes": ""
+  },
+  {
+    "id": "tiramisu-granola",
+    "title": "Tiramisu granola",
+    "status": "to-try",
+    "owners": [
+      "emma"
+    ],
+    "categories": [
+      "breakfast",
+      "snack"
+    ],
+    "vegetarian": true,
+    "servings": "8",
+    "time": "45 mins",
+    "source": {
+      "label": "",
+      "links": [
+        {
+          "text": "The Doctor’s Kitchen",
+          "url": "https://www.thedoctorskitchen.com/recipes/tiramisu-granola"
+        }
+      ]
+    },
+    "image": "images/tiramisu-granola-mx902zji.jpg",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          "400g porridge oats (rolled)",
+          "200g mixed nuts roughly chopped",
+          "1 tsp cinnamon (ground)",
+          "50g pumpkin seeds",
+          "25g sunflower seeds",
+          "25g flaxseed (linseed)",
+          "3 tbsp cacao powder (raw)",
+          "85ml honey",
+          "100g almond butter",
+          "90ml espresso (freshly brewed)",
+          "1 tsp vanilla essence",
+          "2 tbsp coconut oil",
+          "2 eggs",
+          "(just the whites)"
+        ]
+      }
+    ],
+    "directions": [
+      {
+        "group": "",
+        "steps": [
+          "Gather and prepare your ingredients. Preheat the oven to 170°C/150°C fan. Line a large baking tray with baking parchment.",
+          "In a large bowl, mix together the oats, nuts, cinnamon, seeds and cacao powder, until well combined.",
+          "In a small saucepan, combine the honey, almond butter, coffee, vanilla and coconut oil and place over a low–medium heat. Stir until melted and well combined.",
+          "Pour the melted mixture over the dry ingredients and stir until everything is coated.",
+          "In a small bowl, gently whisk the egg whites until frothy. Pour over the granola mixture and stir to combine.",
+          "Transfer the granola mixture to the lined baking tray and spread out in an even layer. Sprinkle with a pinch of salt and press everything down with a spatula.",
+          "Place in the oven for 40 minutes until golden and crisp. Leave to cool completely on the baking tray before breaking up with a spoon and storing in a glass jar."
+        ]
+      }
+    ],
+    "notes": ""
   }
 ]
