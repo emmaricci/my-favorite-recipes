@@ -3386,5 +3386,52 @@
       }
     ],
     "notes": ""
+  },
+  {
+    "id": "protein-power-smoothie",
+    "title": "Protein power smoothie",
+    "status": "favorite",
+    "owners": [
+      "emma"
+    ],
+    "categories": [
+      "breakfast"
+    ],
+    "vegetarian": true,
+    "servings": "1",
+    "time": "5 mins",
+    "source": {
+      "label": "",
+      "links": [
+        {
+          "text": "The Doctor’s Kitchen",
+          "url": "https://www.thedoctorskitchen.com/recipes/rupy-s-protein-power-smoothie"
+        }
+      ]
+    },
+    "image": "images/protein-power-smoothie-mx8zzz6p.jpg",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          "1 banana (frozen) chopped can also use fresh banana with some ice cubes",
+          "30g shelled hemp seeds",
+          "2 tbsp peanut butter",
+          "250ml almond milk",
+          "½ tsp cinnamon (ground)",
+          "30g cacao powder (raw)  or pure cocoa powder",
+          "1 tsp maple syrup"
+        ]
+      }
+    ],
+    "directions": [
+      {
+        "group": "",
+        "steps": [
+          "Gather all ingredients and blend."
+        ]
+      }
+    ],
+    "notes": ""
   }
 ]
